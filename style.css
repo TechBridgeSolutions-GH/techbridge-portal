@@ -1,0 +1,347 @@
+:root {
+  --bg-dark: #0b0d10;
+  --bg-alt: #12151b;
+  --card-bg: #181c24;
+  --gold: #d4af37;
+  --gold-hover: #e6c34d;
+  --gold-glow: rgba(212, 175, 55, 0.28);
+  --text-main: #f4f6f8;
+  --text-muted: #a9b1bd;
+  --border: #272d38;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Header & Thick Bold Shield Emblem */
+.navbar {
+  background: rgba(11, 13, 16, 0.96);
+  border-bottom: 2px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0.9rem 0;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+}
+
+.brand-emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 0 10px var(--gold-glow));
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-main {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--text-main);
+  letter-spacing: 1px;
+}
+
+.brand-sub {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.btn-outline {
+  border: 2px solid var(--gold);
+  color: var(--gold) !important;
+  padding: 0.45rem 1rem;
+  border-radius: 4px;
+  font-weight: 800 !important;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--bg-dark) !important;
+}
+
+/* Hero Section */
+.hero {
+  padding: 5.5rem 0 4.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: clamp(2rem, 4.2vw, 3.3rem);
+  font-weight: 900;
+  line-height: 1.15;
+  max-width: 850px;
+  margin-bottom: 1.35rem;
+}
+
+.hero-sub {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 720px;
+  margin-bottom: 2.1rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: #0b0d10;
+  font-weight: 900;
+  padding: 0.9rem 1.65rem;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--gold-hover);
+}
+
+.btn-secondary {
+  border: 2px solid var(--border);
+  color: var(--text-main);
+  font-weight: 700;
+  padding: 0.9rem 1.65rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* Sections */
+.section {
+  padding: 5rem 0;
+}
+
+.dark-alt {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 1.9rem;
+  font-weight: 900;
+  margin-bottom: 2.75rem;
+  border-left: 5px solid var(--gold);
+  padding-left: 0.9rem;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 1.5rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.75rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Sharp Shield Cards & Chevron Shield Badges (Option 4) */
+.shield-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  padding: 2.25rem 1.65rem 2rem;
+  border-radius: 4px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.shield-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 18px var(--gold-glow);
+}
+
+.shield-badge {
+  width: 68px;
+  height: 76px;
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.06));
+  color: var(--gold);
+  clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 10px;
+  margin-bottom: 1.4rem;
+  position: relative;
+  filter: drop-shadow(0 4px 10px var(--gold-glow));
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.shield-card:hover .shield-badge {
+  background: var(--gold);
+  color: #0b0d10;
+  transform: scale(1.06);
+}
+
+.shield-card h3 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  margin-bottom: 0.7rem;
+  color: var(--text-main);
+}
+
+.shield-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Services */
+.service-box {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  padding: 1.85rem;
+  border-radius: 4px;
+}
+
+.service-box h3 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  margin-bottom: 0.65rem;
+  color: var(--text-main);
+}
+
+.service-box p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tag {
+  display: inline-block;
+  color: var(--gold);
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Contact & Footer */
+.contact-box {
+  text-align: center;
+  background: var(--card-bg);
+  border: 2px solid var(--gold);
+  padding: 3.5rem 1.75rem;
+  border-radius: 4px;
+}
+
+.contact-box h2 {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 1.95rem;
+  font-weight: 900;
+  margin-bottom: 0.8rem;
+}
+
+.contact-box p {
+  color: var(--text-muted);
+  margin-bottom: 1.85rem;
+  font-size: 1.05rem;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 1.85rem 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 3.75rem 0 3.25rem;
+  }
+  .section {
+    padding: 3.75rem 0;
+  }
+  .section-title {
+    font-size: 1.55rem;
+  }
+}
