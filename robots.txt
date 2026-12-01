@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://techbridge-portal.admin-techbridgesolutions.workers.dev/sitemap.xml
